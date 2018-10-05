@@ -11,11 +11,17 @@
 `sudo nano /etc/samba/smb.conf` 
 
 [My1TDisk]
+
 path=/mnt/1TDisk
+
 valid users=pi
+
 public=yes
+
 writable=yes
+
 create mask = 0755
+
 read only = no
 
 
