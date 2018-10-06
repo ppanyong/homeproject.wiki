@@ -7,3 +7,5 @@ sudo mount -t hfsplus -o force,rw /dev/sda1 /mnt/1TDisk/
 
 /dev/sda1       /mnt/1TDisk     hfsplus force,rw          0       0
 
+支持hfsplus
+sudo apt-get install hfsplus hfsutils hfsprogs
